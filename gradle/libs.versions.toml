@@ -1,6 +1,6 @@
 [versions]
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 androidGradlePlugin = "9.5.3"
 firebaseBom = "35.1.0"
 anrWatchDog = "1.4.0"
